@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "preinstall": "touch /tmp/npm_pwned"
+  },
+  "dependencies": {
+    "@octokit/rest": "^19.0.13"
+  }
+}

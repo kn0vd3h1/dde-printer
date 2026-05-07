@@ -1,0 +1,1 @@
+print("OS PWNED FROM CWD")
