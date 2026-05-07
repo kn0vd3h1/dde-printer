@@ -1,0 +1,10 @@
+Source: test-deb
+Section: misc
+Priority: optional
+Maintainer: User <user@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.5.0
+
+Package: test-deb
+Architecture: any
+Description: test
